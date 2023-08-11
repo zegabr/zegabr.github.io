@@ -1,7 +1,7 @@
 {
-  "name": "clone-tabnews",
+  "name": "zegabr-site",
   "version": "1.0.0",
-  "description": "project for curso.dev",
+  "description": "personal website",
   "main": "index.js",
   "scripts": {
     "dev": "next dev",
