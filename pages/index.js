@@ -10,12 +10,22 @@ function Home() {
       <Image src={under_construction_gif} alt="Loading..." />
 
       <h3>
-        Meanwhile, here is my{' '}
+        Meanwhile, here is my links:
+        <br />{' '}
         <Link href="/cv.pdf">
-          CV
+          - CV
+        </Link>
+
+        <br />{' '}
+        <Link href="https://www.linkedin.com/in/josegabrielpereira/">
+          - Linkedin
+        </Link>
+
+        <br /> {' '}
+        <Link href="https://www.github.com/zegabr/">
+          - Github
         </Link>
       </h3>
-
     </div>
   );
 }
