@@ -11,10 +11,6 @@ function Home() {
 
       <h3>
         Meanwhile, here is my links:
-        <br />{' '}
-        <Link href="/cv.pdf">
-          - CV
-        </Link>
 
         <br />{' '}
         <Link href="https://www.linkedin.com/in/josegabrielpereira/">
