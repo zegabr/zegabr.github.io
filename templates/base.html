@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="{{ config.default_language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ config.title }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ config.description }}{% endblock %}">
+  <link rel="stylesheet" href="{{ get_url(path='style.css') }}">
+</head>
+<body>
+  <div class="shell">
+    <header class="site-header">
+      <a class="brand" href="{{ config.base_url }}">
+        <span class="prompt">~/</span>{{ config.extra.handle }}<span class="cursor" aria-hidden="true">_</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="{{ config.base_url }}">home</a>
+        <a href="{{ get_url(path='@/posts/_index.md') }}">posts</a>
+        <a href="{{ get_url(path='cv.pdf') }}">cv</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+      <span>{{ config.extra.author }}</span>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="{{ config.extra.github }}" target="_blank" rel="noopener noreferrer">github</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="{{ config.extra.linkedin }}" target="_blank" rel="noopener noreferrer">linkedin</a>
+    </footer>
+  </div>
+</body>
+</html>

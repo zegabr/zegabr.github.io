@@ -1,0 +1,13 @@
+base_url = "https://zegabr.github.io"
+title = "zegabr"
+description = "Personal website of José Gabriel Pereira"
+default_language = "en"
+compile_sass = false
+build_search_index = false
+generate_feeds = false
+
+[extra]
+author = "José Gabriel Pereira"
+handle = "zegabr"
+github = "https://github.com/zegabr"
+linkedin = "https://www.linkedin.com/in/josegabrielpereira/"
